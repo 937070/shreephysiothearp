@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PranaMotion Physiotherapy &amp; Rehabilitation Clinic | Anisabad, Patna</title>
+  <meta name="description" content="PranaMotion Physiotherapy & Rehabilitation Clinic near Anisabad Golamber, Patna, Bihar. Expert Orthopedic, Spine, Sports Injury, Neurological, Post-Surgical & Pediatric/Geriatric physiotherapy with online booking and home visits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile Navigation">
+      <div class="mobile-drawer__header">
+        <a href="#home" class="brand brand--dark" data-close-drawer>
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.8"/><path d="M16 7c-3.5 3.5-3.5 14.5 0 18M16 7c3.5 3.5 3.5 14.5 0 18M9 14.5c4.5 1.8 9.5 1.8 14 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand__text">
+            <strong>PranaMotion</strong>
+            <small>Anisabad, Patna</small>
+          </span>
+        </a>
+        <button class="icon-btn" type="button" aria-label="Close menu" data-close-drawer>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <ul class="mobile-drawer__links">
+        <li><a href="#home" data-close-drawer>Home</a></li>
+        <li><a href="#about" data-close-drawer>About Us</a></li>
+        <li><a href="#treatments" data-close-drawer>Treatments</a></li>
+        <li><a href="#how-it-works" data-close-drawer>How It Works</a></li>
+        <li><a href="#packages" data-close-drawer>Packages</a></li>
+        <li><a href="#doctors" data-close-drawer>Doctors &amp; Facility</a></li>
+        <li><a href="#testimonials" data-close-drawer>Patient Stories</a></li>
+        <li><a href="#contact-booking" data-close-drawer>Location &amp; Timings</a></li>
+      </ul>
+      <div class="mobile-drawer__footer">
+        <a href="tel:+919835472110" class="mobile-drawer__phone">Call Clinic: +91 98354 72110</a>
+        <a href="#contact-booking" class="btn btn--lime btn--full" data-close-drawer>
+          Book Appointment
+          <span class="arrow-up-right" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Top Utility Bar (Subtle Patna Clinic Info) -->
+  <div class="top-utility">
+    <div class="container top-utility__inner">
+      <div class="top-utility__item">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Anisabad Golamber, Bypass Road, Patna – 800002</span>
+      </div>
+      <div class="top-utility__right">
+        <span>Mon–Sat: 8:30 AM – 1:00 PM &amp; 4:00 PM – 8:30 PM</span>
+        <span class="top-utility__sep" aria-hidden="true">•</span>
+        <a href="tel:+919835472110">+91 98354 72110</a>
+        <button type="button" class="my-bookings-pill" id="myBookingsBtn" hidden>
+          My Bookings (<span id="bookingCountBadge">0</span>)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <header class="hero-wrapper" id="home">
+    <div class="container">
+      <div class="hero-card">
+        <img src="assets/images/hero-physio.jpg" alt="Physiotherapist performing manual spinal and shoulder rehabilitation therapy at PranaMotion Clinic, Anisabad, Patna" class="hero-card__bg">
+        <div class="hero-card__overlay" aria-hidden="true"></div>
+
+        <!-- Overlay Navigation -->
+        <nav class="navbar" aria-label="Primary Navigation">
+          <a href="#home" class="brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.8"/><path d="M16 7c-3.5 3.5-3.5 14.5 0 18M16 7c3.5 3.5 3.5 14.5 0 18M9 14.5c4.5 1.8 9.5 1.8 14 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="brand__text">
+              <strong>PranaMotion</strong>
+              <small>Physio &amp; Rehab • Patna</small>
+            </span>
+          </a>
+
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#treatments">Treatments</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#contact-booking">Contact</a></li>
+          </ul>
+
+          <div class="navbar__actions">
+            <a href="#contact-booking" class="btn btn--lime btn--sm" data-open-booking="quick">
+              BOOK APPOINTMENT <span aria-hidden="true">↗</span>
+            </a>
+            <button class="hamburger" id="menuToggleBtn" type="button" aria-label="Open menu" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Hero Main Content -->
+        <div class="hero-content">
+          <div class="hero-content__left">
+            <span class="pill pill--glass">+ Stronger Through Movement • Anisabad, Patna</span>
+            <h1 class="hero-title">
+              Specialized Physiotherapy Care That Helps You <em>Live Pain Free</em>
+            </h1>
+          </div>
+
+          <div class="hero-bottom-row">
+            <!-- Rotating Stamp + Intro Video/Tour Trigger -->
+            <div class="hero-seal-group">
+              <button type="button" class="seal-btn" id="clinicTourBtn" aria-label="Explore clinic highlights and facilities">
+                <svg class="seal-btn__ring" viewBox="0 0 120 120" aria-hidden="true">
+                  <defs>
+                    <path id="sealCircle" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                  </defs>
+                  <text fill="currentColor" font-size="9.3" font-weight="600" letter-spacing="2.3">
+                    <textPath href="#sealCircle">PRANAMOTION • ANISABAD • PATNA REHAB • </textPath>
+                  </text>
+                </svg>
+                <span class="seal-btn__center">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg>
+                </span>
+              </button>
+
+              <div class="hero-cta-block">
+                <p class="hero-subtitle">
+                  At PranaMotion Physiotherapy &amp; Rehab in Anisabad, Patna, we blend hands-on manual therapy, modern electrotherapy, and evidence-based rehab for lasting recovery.
+                </p>
+                <div class="hero-btn-row">
+                  <a href="#contact-booking" class="btn btn--lime" data-open-booking="quick">
+                    BOOK FREE ASSESSMENT <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="#treatments" class="btn btn--outline-light">
+                    Explore Treatments
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Social Proof Glass Card -->
+            <div class="hero-proof-card">
+              <div class="hero-proof-card__top">
+                <div class="avatar-stack" aria-hidden="true">
+                  <span>RK</span>
+                  <span>SD</span>
+                  <span>AV</span>
+                  <span>FA</span>
+                </div>
+                <div class="hero-proof-card__label">
+                  <strong>12K+ Patients Treated</strong>
+                  <small>4.9 ★ Rated across Patna</small>
+                </div>
+              </div>
+              <a href="#doctors" class="hero-proof-card__preview">
+                <img src="assets/images/clinic-facility.jpg" alt="Modern physiotherapy equipment at PranaMotion Anisabad">
+                <div class="hero-proof-card__preview-meta">
+                  <span>Anisabad Clinic &amp; Rehab Gym</span>
+                  <span class="mini-lime-btn" aria-hidden="true">↗</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-watermark" aria-hidden="true">Physiotherapy</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ABOUT / CLINICAL PHILOSOPHY SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media-left reveal">
+            <img src="assets/images/about-back.jpg" alt="Spine and lumbar posture assessment by senior physiotherapist" loading="lazy">
+          </div>
+
+          <div class="about-copy reveal">
+            <span class="pill pill--stone">+ Expert Physiotherapy Services</span>
+            <h2 class="section-title">Experience The Benefits Of Personalized Rehab Care</h2>
+            <p class="section-lead">
+              Whether you are managing chronic slip disc pain, recovering from knee replacement surgery, or healing after a sports injury in Patna, our MPT-certified specialists address the root biomechanical cause—not just temporary symptoms.
+            </p>
+
+            <div class="ring-metrics">
+              <div class="ring-metric">
+                <div class="ring-chart" style="--pct: 96;" aria-label="96 percent pain relief">
+                  <span>96%</span>
+                </div>
+                <div>
+                  <strong>Pain Relief</strong>
+                  <small>Targeted Manual &amp; IFT Care</small>
+                </div>
+              </div>
+              <div class="ring-metric">
+                <div class="ring-chart" style="--pct: 98;" aria-label="98 percent personalized care">
+                  <span>98%</span>
+                </div>
+                <div>
+                  <strong>Personalized Care</strong>
+                  <small>1-on-1 Recovery Plans</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a href="#contact-booking" class="btn btn--forest" data-open-booking="quick">
+                BOOK CONSULTATION <span aria-hidden="true">↗</span>
+              </a>
+              <span class="clinic-tag">Ground Floor • Wheelchair Accessible</span>
+            </div>
+          </div>
+
+          <div class="about-media-right reveal">
+            <div class="about-right-frame">
+              <img src="assets/images/about-neck.jpg" alt="Cervical and neck pain physiotherapy treatment session" loading="lazy">
+              <div class="floating-badge">
+                <strong>IAP Registered Team</strong>
+                <span>Home Visits Across Patna</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIME MARQUEE TICKER -->
+    <div class="marquee-strip" aria-label="Clinic Care Pillars">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>BETTER MOVEMENT</span>
+          <i class="marquee-icon" aria-hidden="true">✦</i>
+          <span>PERSONALIZED CARE</span>
+          <i class="marquee-icon" aria-hidden="true">✦</i>
+          <span>FEEL BETTER</span>
+          <i class="marquee-icon" aria-hidden="true">✦</i>
+          <span>ORTHOPEDIC &amp; SPINE CARE</span>
+          <i class="marquee-icon" aria-hidden="true">✦</i>
+          <span>SPORTS &amp; NEURO REHAB</span>
+          <i class="marquee-icon" aria-hidden="true">✦</i>
+          <span>ANISABAD, PATNA</span>
+          <i class="marquee-icon" aria-hidden="true">✦</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>BETTER MOVEMENT</span>
+          <i class="marquee-icon">✦</i>
+          <span>PERSONALIZED CARE</span>
+          <i class="marquee-icon">✦</i>
+          <span>FEEL BETTER</span>
+          <i class="marquee-icon">✦</i>
+          <span>ORTHOPEDIC &amp; SPINE CARE</span>
+          <i class="marquee-icon">✦</i>
+          <span>SPORTS &amp; NEURO REHAB</span>
+          <i class="marquee-icon">✦</i>
+          <span>ANISABAD, PATNA</span>
+          <i class="marquee-icon">✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPECIALIZED TREATMENTS & REHAB PROGRAMS -->
+    <section class="section treatments-section" id="treatments">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="pill pill--stone">+ Specialized Treatments</span>
+            <h2 class="section-title">Targeted Physiotherapy &amp; Rehabilitation Programs</h2>
+          </div>
+          <p class="section-subcopy">
+            Evidence-based clinical protocols combining manual mobilization, dry needling, electrotherapy, and progressive exercise therapy for patients across Patna.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter physiotherapy treatments">
+          <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All Specialties</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="ortho">Orthopedic &amp; Spine</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="sports">Sports Rehab</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="neuro">Neurological</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="surgical">Post-Surgical</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="special">Pediatric &amp; Geriatric</button>
+        </div>
+
+        <div class="treatments-grid" id="treatmentsGrid">
+          <!-- Populated cleanly via HTML + enhanced with JS modal details -->
+          <article class="treatment-card reveal" data-category="ortho">
+            <div class="treatment-card__top">
+              <span class="treatment-num">01</span>
+              <span class="treatment-badge">Orthopedic</span>
+            </div>
+            <h3>Orthopedic Physiotherapy</h3>
+            <p>Comprehensive care for knee osteoarthritis, frozen shoulder, joint stiffness, rheumatoid pain, and fracture mobility restoration.</p>
+            <ul class="treatment-tags">
+              <li>Joint Mobilization</li>
+              <li>Ultrasound &amp; Wax Bath</li>
+              <li>Strength Conditioning</li>
+            </ul>
+            <div class="treatment-card__footer">
+              <span>45 mins / session</span>
+              <button type="button" class="link-btn" data-treatment-id="orthopedic">Protocol &amp; Book ↗</button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal" data-category="ortho">
+            <div class="treatment-card__top">
+              <span class="treatment-num">02</span>
+              <span class="treatment-badge">Spine Care</span>
+            </div>
+            <h3>Back &amp; Neck Pain Relief</h3>
+            <p>Specialized non-surgical relief for slip disc (PIVD), sciatica, cervical spondylosis, posture strain, and chronic lower back pain.</p>
+            <ul class="treatment-tags">
+              <li>Spinal Decompression</li>
+              <li>McKenzie &amp; Dry Needling</li>
+              <li>IFT / TENS Therapy</li>
+            </ul>
+            <div class="treatment-card__footer">
+              <span>45 mins / session</span>
+              <button type="button" class="link-btn" data-treatment-id="spine">Protocol &amp; Book ↗</button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal" data-category="sports">
+            <div class="treatment-card__top">
+              <span class="treatment-num">03</span>
+              <span class="treatment-badge">Sports</span>
+            </div>
+            <h3>Sports Injury Rehabilitation</h3>
+            <p>Accelerated return-to-play rehab for ACL/MCL ligament sprains, rotator cuff injuries, tennis elbow, plantar fasciitis, and muscle tears.</p>
+            <ul class="treatment-tags">
+              <li>Kinesio Taping</li>
+              <li>Myofascial Release</li>
+              <li>Agility &amp; Load Rehab</li>
+            </ul>
+            <div class="treatment-card__footer">
+              <span>50 mins / session</span>
+              <button type="button" class="link-btn" data-treatment-id="sports">Protocol &amp; Book ↗</button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal" data-category="neuro">
+            <div class="treatment-card__top">
+              <span class="treatment-num">04</span>
+              <span class="treatment-badge">Neuro Rehab</span>
+            </div>
+            <h3>Neurological Physiotherapy</h3>
+            <p>Structured neuro-plasticity training for stroke paralysis recovery, Bell's palsy, Parkinson's balance issues, and peripheral neuropathy.</p>
+            <ul class="treatment-tags">
+              <li>PNF Facilitation</li>
+              <li>Gait &amp; Balance Lab</li>
+              <li>Muscle Stimulation</li>
+            </ul>
+            <div class="treatment-card__footer">
+              <span>60 mins / session</span>
+              <button type="button" class="link-btn" data-treatment-id="neuro">Protocol &amp; Book ↗</button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal" data-category="surgical">
+            <div class="treatment-card__top">
+              <span class="treatment-num">05</span>
+              <span class="treatment-badge">Post-Op</span>
+            </div>
+            <h3>Post-Surgical Rehabilitation</h3>
+            <p>Milestone-driven recovery after Total Knee Replacement (TKR), Hip Replacement (THR), spine surgery, and orthopedic ORIF fixation.</p>
+            <ul class="treatment-tags">
+              <li>ROM Restoration</li>
+              <li>Scar &amp; Swelling Care</li>
+              <li>Safe Ambulation</li>
+            </ul>
+            <div class="treatment-card__footer">
+              <span>45–60 mins / session</span>
+              <button type="button" class="link-btn" data-treatment-id="surgical">Protocol &amp; Book ↗</button>
+            </div>
+          </article>
+
+          <article class="treatment-card reveal" data-category="special">
+            <div class="treatment-card__top">
+              <span class="treatment-num">06</span>
+              <span class="treatment-badge">All Ages</span>
+            </div>
+            <h3>Pediatric &amp; Geriatric Care</h3>
+            <p>Gentle milestone support for cerebral palsy &amp; torticollis in children, plus fall-prevention and arthritis mobility care for seniors.</p>
+            <ul class="treatment-tags">
+              <li>NDT Pediatric Therapy</li>
+              <li>Senior Fall Prevention</li>
+              <li>Home Visit Option</li>
+            </ul>
+            <div class="treatment-card__footer">
+              <span>45 mins / session</span>
+              <button type="button" class="link-btn" data-treatment-id="pediatric-geriatric">Protocol &amp; Book ↗</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS (Interactive 3-Step Card from Reference) -->
+    <section class="section how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="pill pill--stone">+ How It Works</span>
+          <h2 class="section-title">A Simple Path To Better Movement</h2>
+        </div>
+
+        <div class="how-card reveal">
+          <div class="how-steps" role="tablist" aria-label="Three steps to start physiotherapy">
+            <button type="button" class="how-step is-active" data-step="0" role="tab" aria-selected="true">
+              <span class="how-step__num">• 01</span>
+              <div class="how-step__body">
+                <h3>Book An Appointment</h3>
+                <p>Reserve your preferred slot online in under 60 seconds for an Anisabad clinic visit or home physiotherapy across Patna, with zero waiting time.</p>
+              </div>
+            </button>
+
+            <button type="button" class="how-step" data-step="1" role="tab" aria-selected="false">
+              <span class="how-step__num">• 02</span>
+              <div class="how-step__body">
+                <h3>Start Your Treatment</h3>
+                <p>Undergo a thorough biomechanical, orthopedic, or neurological assessment with our MPT doctors and begin targeted pain-relief &amp; manual therapy on day one.</p>
+              </div>
+            </button>
+
+            <button type="button" class="how-step" data-step="2" role="tab" aria-selected="false">
+              <span class="how-step__num">• 03</span>
+              <div class="how-step__body">
+                <h3>Move And Feel Better</h3>
+                <p>Track measurable gains in joint range, strength, and posture week by week with guided home exercises so pain stays away long-term.</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="how-visual">
+            <img id="howVisualImg" src="assets/images/how-it-works.jpg" alt="Physiotherapist consulting with patient and explaining digital recovery plan" loading="lazy">
+            <div class="how-visual__caption" id="howVisualCaption">
+              <strong>Step 01 • Instant Scheduling</strong>
+              <span>Morning &amp; evening slots available Mon–Sun in Anisabad</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK FOREST EMERALD BENTO STATS & SPINE FEATURE -->
+    <section class="emerald-band">
+      <div class="container">
+        <div class="emerald-grid">
+          <!-- Left 2x2 Bento Stats -->
+          <div class="bento-stats reveal">
+            <div class="bento-card bento-card--lime">
+              <div class="bento-value">4.9 ★</div>
+              <div class="bento-label">Google Patient Rating<br><small>640+ Verified Patna Reviews</small></div>
+            </div>
+
+            <div class="bento-card bento-card--white">
+              <div class="bento-value">14+ Yrs</div>
+              <div class="bento-label">Clinical Rehab Expertise<br><small>MPT Orthopedic &amp; Neuro Team</small></div>
+            </div>
+
+            <div class="bento-card bento-card--lime">
+              <div class="bento-value">98%</div>
+              <div class="bento-label">Patient Satisfaction<br><small>Measurable Mobility Gains</small></div>
+            </div>
+
+            <div class="bento-card bento-card--glass">
+              <div class="bento-value">12K+</div>
+              <div class="bento-label">Rehab Sessions Delivered<br><small>Clinic &amp; Home Visits in Patna</small></div>
+            </div>
+          </div>
+
+          <!-- Right Feature Narrative + Spine Visual -->
+          <div class="emerald-feature reveal">
+            <span class="pill pill--emerald">+ Modern Clinical Modality Suite</span>
+            <h2 class="section-title section-title--light">The Reliable Choice For Lasting Pain Relief</h2>
+            <p class="emerald-copy">
+              Experience the difference that genuine one-on-one clinical care makes—where every treatment in Anisabad combines precision spinal diagnostics, medical-grade electrotherapy, and progressive functional rehab.
+            </p>
+
+            <div class="spine-showcase">
+              <img src="assets/images/spine-visual.jpg" alt="Anatomical spine alignment and rehabilitation precision visualization" loading="lazy">
+              <div class="spine-showcase__card">
+                <span class="spine-showcase__tag">Integrated Modalities</span>
+                <h4>Class-4 Laser • IFT • Ultrasound • Spinal Traction</h4>
+                <p>Sanitized private cabins, female physiotherapists available, and ground-floor stretcher access near Anisabad Golamber.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TREATMENT PACKAGES & PRICING -->
+    <section class="section packages-section" id="packages">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="pill pill--stone">+ Transparent Care Plans</span>
+          <h2 class="section-title">Treatment Packages Built For Your Recovery</h2>
+          <p class="section-subcopy">
+            Clear, upfront pricing with zero hidden charges. Switch between Anisabad clinic sessions and doorstep home physiotherapy across Patna.
+          </p>
+
+          <div class="visit-toggle" role="group" aria-label="Select visit mode for package pricing">
+            <button type="button" class="visit-toggle__btn is-active" data-visit-mode="clinic">Clinic Visit (Anisabad)</button>
+            <button type="button" class="visit-toggle__btn" data-visit-mode="home">Home Visit (Patna)</button>
+          </div>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card reveal" data-pkg-id="assessment">
+            <div class="package-card__head">
+              <span class="package-tag">Single Session</span>
+              <h3>Assessment &amp; Relief</h3>
+              <p>Complete musculoskeletal evaluation, root-cause diagnosis &amp; first therapy session.</p>
+            </div>
+            <div class="package-price">
+              <strong data-clinic-price="₹500" data-home-price="₹850">₹500</strong>
+              <span>/ session (45 mins)</span>
+            </div>
+            <ul class="package-list">
+              <li>Detailed posture &amp; range-of-motion test</li>
+              <li>Targeted pain-relief electrotherapy (IFT/US)</li>
+              <li>Manual myofascial release</li>
+              <li>Printed / WhatsApp home exercise plan</li>
+            </ul>
+            <button type="button" class="btn btn--outline-forest btn--full" data-select-package="Assessment & Relief Session">
+              Book This Session ↗
+            </button>
+          </article>
+
+          <article class="package-card package-card--featured reveal" data-pkg-id="acute-7">
+            <div class="package-card__head">
+              <span class="package-tag package-tag--lime">Most Popular • Save 20%</span>
+              <h3>7-Day Pain Relief Pack</h3>
+              <p>Intensive daily protocol for acute slip disc, sciatica, neck stiffness, or frozen shoulder.</p>
+            </div>
+            <div class="package-price">
+              <strong data-clinic-price="₹2,800" data-home-price="₹4,900">₹2,800</strong>
+              <span>/ 7 sessions</span>
+            </div>
+            <ul class="package-list">
+              <li>7 one-on-one supervised sessions</li>
+              <li>Manual therapy + Dry needling / Cupping</li>
+              <li>Spinal traction / Ultrasound &amp; IFT</li>
+              <li>Ergonomic workstation &amp; sleep guidance</li>
+            </ul>
+            <button type="button" class="btn btn--lime btn--full" data-select-package="7-Day Pain Relief Pack">
+              Select 7-Day Pack ↗
+            </button>
+          </article>
+
+          <article class="package-card reveal" data-pkg-id="ortho-15">
+            <div class="package-card__head">
+              <span class="package-tag">Rehab Standard • Save 26%</span>
+              <h3>15-Session Ortho &amp; Post-Op</h3>
+              <p>Structured milestone recovery for ACL/ligament tears, TKR/THR surgery, and chronic arthritis.</p>
+            </div>
+            <div class="package-price">
+              <strong data-clinic-price="₹5,500" data-home-price="₹9,500">₹5,500</strong>
+              <span>/ 15 sessions</span>
+            </div>
+            <ul class="package-list">
+              <li>Progressive joint flexion &amp; strength milestones</li>
+              <li>Gait re-education &amp; balance stability</li>
+              <li>Kinesio taping &amp; cryotherapy included</li>
+              <li>Bi-weekly progress report with doctor</li>
+            </ul>
+            <button type="button" class="btn btn--outline-forest btn--full" data-select-package="15-Session Ortho & Post-Op">
+              Select 15-Session Pack ↗
+            </button>
+          </article>
+
+          <article class="package-card reveal" data-pkg-id="neuro-30">
+            <div class="package-card__head">
+              <span class="package-tag">Comprehensive • Save 32%</span>
+              <h3>30-Day Neuro &amp; Senior Care</h3>
+              <p>Dedicated long-term mobility program for stroke recovery, Parkinson's, and geriatric balance.</p>
+            </div>
+            <div class="package-price">
+              <strong data-clinic-price="₹10,200" data-home-price="₹17,500">₹10,200</strong>
+              <span>/ 30 sessions</span>
+            </div>
+            <ul class="package-list">
+              <li>PNF neuro-facilitation &amp; transfer training</li>
+              <li>Parallel-bar gait &amp; fall-prevention drills</li>
+              <li>Family caregiver training &amp; support</li>
+              <li>Weekly MPT senior doctor review</li>
+            </ul>
+            <button type="button" class="btn btn--outline-forest btn--full" data-select-package="30-Day Neuro & Senior Care">
+              Select 30-Day Pack ↗
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTORS & CLINIC FACILITIES -->
+    <section class="section doctors-section" id="doctors">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="pill pill--stone">+ Our Medical Team</span>
+            <h2 class="section-title">Meet Your Rehabilitation Specialists</h2>
+          </div>
+          <p class="section-subcopy">
+            Every patient at PranaMotion Anisabad is assessed and treated by qualified Bachelor &amp; Master of Physiotherapy (MPT) clinicians registered with the Indian Association of Physiotherapists.
+          </p>
+        </div>
+
+        <div class="doctors-grid">
+          <article class="doctor-card reveal">
+            <div class="doctor-card__img">
+              <img src="assets/images/doctor-1.jpg" alt="Dr. Rajeshwar Kumar Sinha, Chief Orthopedic and Spine Physiotherapist" loading="lazy">
+              <span class="doctor-exp">14+ Yrs Exp.</span>
+            </div>
+            <div class="doctor-card__body">
+              <span class="doctor-role">Chief Physiotherapist &amp; Founder</span>
+              <h3>Dr. Rajeshwar Kumar Sinha (PT)</h3>
+              <p class="doctor-cred">MPT (Orthopedics), MIAP • Certified Manual Therapist</p>
+              <p class="doctor-bio">Specialist in non-surgical slip disc (PIVD), sciatica, cervical spondylosis, and post-knee replacement rehabilitation. Formerly Senior Rehab Consultant in Patna.</p>
+              <div class="doctor-card__footer">
+                <span>Mon–Sat • Morning &amp; Evening</span>
+                <button type="button" class="link-btn" data-select-doctor="Dr. Rajeshwar Kumar Sinha (PT)">Book Dr. Sinha ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-card reveal">
+            <div class="doctor-card__img">
+              <img src="assets/images/doctor-2.jpg" alt="Dr. Ananya Verma, Senior Neurological and Pediatric Physiotherapist" loading="lazy">
+              <span class="doctor-exp">9+ Yrs Exp.</span>
+            </div>
+            <div class="doctor-card__body">
+              <span class="doctor-role">Neuro &amp; Women's Rehab Lead</span>
+              <h3>Dr. Ananya Verma (PT)</h3>
+              <p class="doctor-cred">MPT (Neurology), Certified NDT &amp; Geriatric Specialist</p>
+              <p class="doctor-bio">Focused on post-stroke paralysis recovery, Parkinson's gait restoration, pediatric milestone therapy, and dedicated female-friendly pelvic &amp; spine care.</p>
+              <div class="doctor-card__footer">
+                <span>Mon–Sat • 9:00 AM – 6:30 PM</span>
+                <button type="button" class="link-btn" data-select-doctor="Dr. Ananya Verma (PT)">Book Dr. Verma ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doctor-card reveal">
+            <div class="doctor-card__img">
+              <img src="assets/images/doctor-3.jpg" alt="Dr. Vikramaditya Singh, Sports Injury and Musculoskeletal Physiotherapist" loading="lazy">
+              <span class="doctor-exp">11+ Yrs Exp.</span>
+            </div>
+            <div class="doctor-card__body">
+              <span class="doctor-role">Sports &amp; Musculoskeletal Lead</span>
+              <h3>Dr. Vikramaditya Singh (PT)</h3>
+              <p class="doctor-cred">MPT (Sports), Certified Dry Needling &amp; Kinesio Taping</p>
+              <p class="doctor-bio">Works extensively with cricketers, runners, and young adults recovering from ACL/meniscus tears, shoulder impingement, and ligament injuries.</p>
+              <div class="doctor-card__footer">
+                <span>Mon–Sun • Morning &amp; Evening</span>
+                <button type="button" class="link-btn" data-select-doctor="Dr. Vikramaditya Singh (PT)">Book Dr. Singh ↗</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Clinic Facilities Highlight -->
+        <div class="facility-banner reveal">
+          <div class="facility-banner__img">
+            <img src="assets/images/clinic-facility.jpg" alt="PranaMotion Physiotherapy Clinic Anisabad rehab gym and treatment cabins" loading="lazy">
+          </div>
+          <div class="facility-banner__content">
+            <span class="pill pill--stone">+ Anisabad Facility</span>
+            <h3>Designed For Comfort, Privacy &amp; Clinical Precision</h3>
+            <p>Conveniently located on the ground floor near Anisabad Golamber for effortless wheelchair, walker, and senior citizen access—with dedicated parking outside.</p>
+            <div class="facility-features">
+              <div><strong>Private Cabins</strong><span>Female therapist option &amp; quiet recovery</span></div>
+              <div><strong>Electrotherapy Bay</strong><span>IFT, TENS, Ultrasound, Laser &amp; Traction</span></div>
+              <div><strong>Active Rehab Gym</strong><span>Parallel bars, balance boards &amp; wall pulleys</span></div>
+              <div><strong>Patna Home Care</strong><span>Portable electrotherapy &amp; kits at your doorstep</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (Fanned Cards Section matching reference) -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="pill pill--stone">+ Real Stories. Real Progress.</span>
+          <h2 class="section-title">Hear From Our Happy Patients</h2>
+        </div>
+
+        <div class="testimonials-fan" id="testimonialsFan">
+          <article class="t-card t-card--tilt-left-2" data-t-index="0">
+            <div class="t-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"My L4-L5 slip disc pain made even standing for 5 minutes impossible. After 10 sessions with Dr. Rajeshwar in Anisabad, I am back to riding my bike pain-free."</p>
+            <div class="t-author">
+              <span class="t-avatar">RR</span>
+              <div>
+                <strong>Rajeev Ranjan</strong>
+                <small>Anisabad, Patna • Slip Disc</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="t-card t-card--tilt-left-1" data-t-index="1">
+            <div class="t-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"After my mother's Total Knee Replacement, we booked PranaMotion's home visit package in Phulwari Sharif. Dr. Ananya's patience helped her walk independently in 3 weeks."</p>
+            <div class="t-author">
+              <span class="t-avatar">SD</span>
+              <div>
+                <strong>Sunita Devi (c/o Rohit)</strong>
+                <small>Phulwari Sharif • Post-TKR Rehab</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="t-card t-card--featured" data-t-index="2">
+            <img src="assets/images/about-neck.jpg" alt="Featured patient recovery story at PranaMotion Patna" loading="lazy">
+            <div class="t-card__video-overlay">
+              <button type="button" class="t-play-btn" id="openStoryModalBtn" aria-label="Read featured recovery story">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg>
+              </button>
+              <div class="t-featured-meta">
+                <strong>Aman Kumar Verma</strong>
+                <small>Gardanibagh • ACL Sports Recovery</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="t-card t-card--tilt-right-1" data-t-index="3">
+            <div class="t-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Severe frozen shoulder had restricted my arm movement for 6 months. Gentle mobilization and IFT here gave me full overhead reach without painful injections."</p>
+            <div class="t-author">
+              <span class="t-avatar">MJ</span>
+              <div>
+                <strong>Meera Jha</strong>
+                <small>Chitkohra, Patna • Frozen Shoulder</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="t-card t-card--tilt-right-2" data-t-index="4">
+            <div class="t-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Cleanest physiotherapy center near Bypass Road. Punctual slots, honest pricing, and my father's post-stroke balance improved remarkably with their gait lab."</p>
+            <div class="t-author">
+              <span class="t-avatar">FA</span>
+              <div>
+                <strong>Faisal Akhtar</strong>
+                <small>Sipara, Patna • Neuro Rehab</small>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="t-controls">
+          <button type="button" class="circle-nav-btn" id="prevTestimonialBtn" aria-label="Previous patient review">←</button>
+          <span class="t-counter" id="testimonialStatus">Showing 5 Verified Patna Patient Reviews</span>
+          <button type="button" class="circle-nav-btn circle-nav-btn--dark" id="nextTestimonialBtn" aria-label="Next patient review">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONLINE APPOINTMENT SCHEDULER & ANISABAD CLINIC LOCATION -->
+    <section class="section booking-section" id="contact-booking">
+      <div class="container">
+        <div class="booking-layout">
+          <!-- Left: Address, Timings & Anisabad Landmark Map -->
+          <div class="clinic-info-panel reveal">
+            <span class="pill pill--emerald">+ Visit Our Patna Clinic</span>
+            <h2 class="section-title section-title--light">Anisabad Clinic Details &amp; Timings</h2>
+            <p class="clinic-info-lead">
+              Easily reachable from Anisabad Golamber, Phulwari Sharif, Chitkohra, Gardanibagh, Sipara, Beur, and Mithapur.
+            </p>
+
+            <div class="info-cards-stack">
+              <div class="info-tile">
+                <span class="info-tile__icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Clinic Address</strong>
+                  <p>Ground Floor, Shanti Complex, Near Anisabad Golamber, Bypass Road, Anisabad, Patna, Bihar 800002</p>
+                  <small>Landmark: Opposite HDFC Bank ATM, 150m towards Phulwari Road</small>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-tile__icon" aria-hidden="true">🕒</span>
+                <div>
+                  <strong>Consultation &amp; Rehab Timings</strong>
+                  <p>Monday – Saturday: 8:30 AM – 1:00 PM &amp; 4:00 PM – 8:30 PM</p>
+                  <small>Sunday: 9:30 AM – 1:30 PM (Prior Appointment Only)</small>
+                </div>
+              </div>
+
+              <div class="info-tile">
+                <span class="info-tile__icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Direct Helpline &amp; Home Visits</strong>
+                  <p><a href="tel:+919835472110">+91 98354 72110</a> &nbsp;|&nbsp; <a href="mailto:care@pranamotionpatna.in">care@pranamotionpatna.in</a></p>
+                  <small>Home physio within 8 km radius of Anisabad, Patna</small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Directions / Landmark Card -->
+            <div class="map-card">
+              <div class="map-card__pin-grid" aria-hidden="true">
+                <span class="map-road map-road--h">Bypass Road (NH-30)</span>
+                <span class="map-road map-road--v">Phulwari – Chitkohra Rd</span>
+                <span class="map-golamber">Anisabad Golamber</span>
+                <span class="map-clinic-pin">● PranaMotion Clinic</span>
+              </div>
+              <div class="map-card__footer">
+                <div>
+                  <strong>Pin: 800002 • Anisabad, Patna</strong>
+                  <small>Free two-wheeler &amp; car parking available</small>
+                </div>
+                <a href="https://maps.google.com/?q=Anisabad+Golamber+Patna+Bihar+800002" target="_blank" rel="noopener noreferrer" class="btn btn--lime btn--sm">
+                  Open Google Maps ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Booking & Inquiry Panel -->
+          <div class="booking-form-panel reveal">
+            <div class="panel-tabs" role="tablist" aria-label="Choose form type">
+              <button type="button" class="panel-tab is-active" id="tabBookBtn" data-panel-tab="booking" role="tab" aria-selected="true">
+                Book Rehab Slot
+              </button>
+              <button type="button" class="panel-tab" id="tabInquiryBtn" data-panel-tab="inquiry" role="tab" aria-selected="false">
+                Ask a Question / Callback
+              </button>
+            </div>
+
+            <div id="bookingTabPanel">
+              <div id="bookingFormContainer">
+                <div class="booking-form-header">
+                  <span class="pill pill--stone">+ Instant Online Scheduling</span>
+                  <h3>Book Your Physiotherapy Slot</h3>
+                  <p>Select your treatment, specialist, and preferred time slot. Pay directly at the clinic or after your home session.</p>
+                </div>
+
+                <form id="appointmentForm" novalidate>
+                <!-- Visit Mode Toggle -->
+                <div class="form-group">
+                  <label>Consultation Mode</label>
+                  <div class="segmented-control">
+                    <label class="segmented-option">
+                      <input type="radio" name="visitMode" value="Clinic Visit (Anisabad)" checked>
+                      <span>Clinic Visit (Anisabad)</span>
+                    </label>
+                    <label class="segmented-option">
+                      <input type="radio" name="visitMode" value="Home Visit (Patna)">
+                      <span>Home Visit (Patna)</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="treatmentSelect">Treatment / Condition *</label>
+                    <select id="treatmentSelect" name="treatment" required>
+                      <option value="Orthopedic Physiotherapy">Orthopedic Physiotherapy</option>
+                      <option value="Back & Neck Pain Relief">Back &amp; Neck Pain / Sciatica</option>
+                      <option value="Sports Injury Rehabilitation">Sports Injury Rehabilitation</option>
+                      <option value="Neurological Physiotherapy">Neurological Physiotherapy</option>
+                      <option value="Post-Surgical Rehabilitation">Post-Surgical Rehab (TKR/ACL)</option>
+                      <option value="Pediatric & Geriatric Care">Pediatric &amp; Geriatric Care</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="packageSelect">Treatment Package (Optional)</label>
+                    <select id="packageSelect" name="package">
+                      <option value="Assessment & Relief Session">Single Assessment &amp; Relief (₹500 / ₹850)</option>
+                      <option value="7-Day Pain Relief Pack">7-Day Pain Relief Pack (₹2,800 / ₹4,900)</option>
+                      <option value="15-Session Ortho & Post-Op">15-Session Ortho &amp; Post-Op (₹5,500 / ₹9,500)</option>
+                      <option value="30-Day Neuro & Senior Care">30-Day Neuro &amp; Senior Care (₹10,200 / ₹17,500)</option>
+                      <option value="Decide After Assessment">Decide After Doctor Assessment</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="doctorSelect">Preferred Specialist</label>
+                    <select id="doctorSelect" name="doctor">
+                      <option value="First Available Specialist">First Available Specialist</option>
+                      <option value="Dr. Rajeshwar Kumar Sinha (PT)">Dr. Rajeshwar Kumar Sinha (Ortho/Spine)</option>
+                      <option value="Dr. Ananya Verma (PT)">Dr. Ananya Verma (Neuro/Pediatric)</option>
+                      <option value="Dr. Vikramaditya Singh (PT)">Dr. Vikramaditya Singh (Sports/Ortho)</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="appointmentDate">Preferred Date *</label>
+                    <input type="date" id="appointmentDate" name="date" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Select Time Slot *</label>
+                  <div class="slot-grid" id="slotGrid" role="radiogroup" aria-label="Available appointment time slots">
+                    <button type="button" class="slot-btn" data-slot="08:30 AM">08:30 AM</button>
+                    <button type="button" class="slot-btn is-selected" data-slot="09:30 AM">09:30 AM</button>
+                    <button type="button" class="slot-btn" data-slot="10:30 AM">10:30 AM</button>
+                    <button type="button" class="slot-btn" data-slot="11:45 AM">11:45 AM</button>
+                    <button type="button" class="slot-btn" data-slot="04:30 PM">04:30 PM</button>
+                    <button type="button" class="slot-btn" data-slot="05:30 PM">05:30 PM</button>
+                    <button type="button" class="slot-btn" data-slot="06:30 PM">06:30 PM</button>
+                    <button type="button" class="slot-btn" data-slot="07:30 PM">07:30 PM</button>
+                  </div>
+                  <input type="hidden" id="selectedSlotInput" name="timeSlot" value="09:30 AM">
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="patientName">Patient Full Name *</label>
+                    <input type="text" id="patientName" name="patientName" placeholder="e.g. Amitabh Kumar" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="patientPhone">Mobile Number (WhatsApp) *</label>
+                    <input type="tel" id="patientPhone" name="phone" placeholder="10-digit mobile e.g. 9835472110" pattern="[0-9+\s-]{10,15}" required>
+                  </div>
+                </div>
+
+                <div class="form-group" id="homeAddressGroup" hidden>
+                  <label for="homeAddress">Patna Locality / Home Address *</label>
+                  <input type="text" id="homeAddress" name="homeAddress" placeholder="e.g. Road No. 2, Anisabad / Phulwari Sharif / Gardanibagh">
+                </div>
+
+                <div class="form-group">
+                  <label for="patientNotes">Pain Area or Medical History (Optional)</label>
+                  <textarea id="patientNotes" name="notes" rows="2" placeholder="Briefly describe pain duration, surgery date, or doctor referral..."></textarea>
+                </div>
+
+                <p class="form-error" id="formError" role="alert" hidden></p>
+
+                <button type="submit" id="submitBookingBtn" class="btn btn--forest btn--full btn--lg">
+                  Confirm Appointment Slot <span aria-hidden="true">↗</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Instant Confirmation Pass (Shown after booking) -->
+            <div class="confirmation-pass" id="confirmationPass" hidden>
+              <div class="confirmation-pass__badge">✓ Appointment Saved &amp; Confirmed</div>
+              <h3>Your Rehab Slot Is Reserved!</h3>
+              <p>Please arrive 10 minutes prior (or keep your phone reachable for Home Visits) with any recent X-Ray or MRI reports.</p>
+
+              <div class="pass-details" id="passDetails"></div>
+
+              <div class="confirmation-pass__actions">
+                <button type="button" class="btn btn--lime" id="bookAnotherBtn">Book Another Appointment ↗</button>
+                <button type="button" class="btn btn--outline-forest" id="printSlipBtn">Print / Save Pass</button>
+              </div>
+            </div>
+            </div>
+
+            <!-- General Inquiry / Callback Tab Panel -->
+            <div id="inquiryTabPanel" hidden>
+              <div id="inquiryFormContainer">
+                <div class="booking-form-header">
+                  <span class="pill pill--stone">+ Patient Helpdesk • Anisabad</span>
+                  <h3>Request a Callback or Ask a Doctor</h3>
+                  <p>Have questions about treatment charges, MRI reports, or home visit availability in your Patna locality? Send us an inquiry.</p>
+                </div>
+
+                <form id="inquiryForm" novalidate>
+                  <div class="form-row-2">
+                    <div class="form-group">
+                      <label for="inquiryName">Your Full Name *</label>
+                      <input type="text" id="inquiryName" name="fullName" placeholder="e.g. Neha Kumari" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="inquiryPhone">Mobile / WhatsApp Number *</label>
+                      <input type="tel" id="inquiryPhone" name="phone" placeholder="10-digit mobile number" pattern="[0-9+\s-]{10,15}" required>
+                    </div>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div class="form-group">
+                      <label for="inquiryEmail">Email Address (Optional)</label>
+                      <input type="email" id="inquiryEmail" name="email" placeholder="name@example.com">
+                    </div>
+                    <div class="form-group">
+                      <label for="inquiryLocality">Patna Locality</label>
+                      <input type="text" id="inquiryLocality" name="locality" placeholder="e.g. Anisabad / Phulwari / Sipara">
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="inquiryTopic">Inquiry Topic *</label>
+                    <select id="inquiryTopic" name="inquiryTopic" required>
+                      <option value="Treatment & Recovery Advice">Treatment &amp; Recovery Advice</option>
+                      <option value="Home Physiotherapy Availability">Home Physiotherapy Availability</option>
+                      <option value="Package & Fee Details">Package &amp; Fee Details</option>
+                      <option value="Post-Surgery Rehab Guidance">Post-Surgery Rehab Guidance</option>
+                      <option value="Clinic Timings & Directions">Clinic Timings &amp; Directions</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="inquiryMessage">Your Question or Symptoms *</label>
+                    <textarea id="inquiryMessage" name="message" rows="3" placeholder="Tell us briefly how our physiotherapy team can help you..." required></textarea>
+                  </div>
+
+                  <p class="form-error" id="inquiryFormError" role="alert" hidden></p>
+
+                  <button type="submit" id="submitInquiryBtn" class="btn btn--forest btn--full btn--lg">
+                    Send Inquiry &amp; Request Callback <span aria-hidden="true">↗</span>
+                  </button>
+                </form>
+              </div>
+
+              <div class="confirmation-pass" id="inquiryConfirmationPass" hidden>
+                <div class="confirmation-pass__badge">✓ Inquiry Received</div>
+                <h3>Thank You! We Will Call You Shortly.</h3>
+                <p>Our Anisabad clinic coordinator has received your inquiry and will reach out during clinic hours (8:30 AM – 8:30 PM).</p>
+                <div class="pass-details" id="inquiryPassDetails"></div>
+                <div class="confirmation-pass__actions">
+                  <button type="button" class="btn btn--lime" id="sendAnotherInquiryBtn">Send Another Inquiry ↗</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.8"/><path d="M16 7c-3.5 3.5-3.5 14.5 0 18M16 7c3.5 3.5 3.5 14.5 0 18M9 14.5c4.5 1.8 9.5 1.8 14 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="brand__text">
+              <strong>PranaMotion</strong>
+              <small>Physiotherapy &amp; Rehab</small>
+            </span>
+          </a>
+          <p>Trusted orthopedic, spine, sports, and neurological rehabilitation center serving Anisabad and greater Patna, Bihar with ethical, evidence-based physiotherapy.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Clinic</a></li>
+            <li><a href="#treatments">Treatments</a></li>
+            <li><a href="#packages">Packages &amp; Pricing</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="#contact-booking">Book Online</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Specialties</h4>
+          <ul>
+            <li><a href="#treatments">Back &amp; Slip Disc Care</a></li>
+            <li><a href="#treatments">Knee &amp; Post-Op Rehab</a></li>
+            <li><a href="#treatments">Sports Injury Clinic</a></li>
+            <li><a href="#treatments">Stroke &amp; Neuro Rehab</a></li>
+            <li><a href="#treatments">Home Physiotherapy Patna</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Anisabad Clinic</h4>
+          <p class="footer-contact">
+            Shanti Complex, Near Anisabad Golamber, Bypass Road, Patna – 800002<br>
+            <strong>Phone:</strong> +91 98354 72110<br>
+            <strong>Hours:</strong> 8:30 AM – 8:30 PM
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 PranaMotion Physiotherapy &amp; Rehabilitation Clinic, Anisabad, Patna.</span>
+        <span>Built for Patient-First Care Across Bihar</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- REUSABLE MODAL (Treatment Protocol Details / Story Preview / Saved Bookings) -->
+  <div class="modal" id="appModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" aria-label="Close dialog" data-close-modal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
